@@ -37,6 +37,11 @@
 ## 🎥 Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [CKA Under Pressure: A Better Way to Practice &lpar;KubeCon NA 2026 Talk&rpar;](https://www.youtube.com/watch?v=f-tgCJ6Av6c)
+- [Build Your First Kubernetes Operator with Kubebuilder and Go](https://www.youtube.com/watch?v=gs3_7u7tH_M)
+- [Kubernetes Architecture Explained: Control Plane vs Worker Nodes](https://www.youtube.com/watch?v=NfVifspmz9k)
+- [I asked AI to build me a complete #k8s networking, learning plan, and it crushed it! ￼🔗IN COMMENTS](https://www.youtube.com/shorts/-t3I4D8Zm1I)
+- [up to 65% off #kubernetes certification 🎉 If your #AcingTheCKA let me know in the comments #cka](https://www.youtube.com/shorts/1Wqx0vNot2Y)
 <!-- YOUTUBE:END -->
 
 ⚡ Fun fact: I used to work on a dairy farm 🐮
