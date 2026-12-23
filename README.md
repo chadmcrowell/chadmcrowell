@@ -38,9 +38,9 @@
 
 <!-- VIDEOS:START -->
 <table>
+<tr><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE"><img src="https://i.ytimg.com/vi/F7yuT70EtsE/mqdefault.jpg" width="200" alt="Kubernetes Control Plane Explained in 2 Minutes"></a></td><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE">Kubernetes Control Plane Explained in 2 Minutes</a></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c"><img src="https://i.ytimg.com/vi/f-tgCJ6Av6c/mqdefault.jpg" width="200" alt="CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)"></a></td><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c">CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)</a></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=gs3_7u7tH_M"><img src="https://i.ytimg.com/vi/gs3_7u7tH_M/mqdefault.jpg" width="200" alt="Build Your First Kubernetes Operator with Kubebuilder and Go"></a></td><td><a href="https://www.youtube.com/watch?v=gs3_7u7tH_M">Build Your First Kubernetes Operator with Kubebuilder and Go</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=NfVifspmz9k"><img src="https://i.ytimg.com/vi/NfVifspmz9k/mqdefault.jpg" width="200" alt="Kubernetes Architecture Explained: Control Plane vs Worker Nodes"></a></td><td><a href="https://www.youtube.com/watch?v=NfVifspmz9k">Kubernetes Architecture Explained: Control Plane vs Worker Nodes</a></td></tr>
 </table>
 <!-- VIDEOS:END -->
 
