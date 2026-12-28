@@ -38,9 +38,9 @@
 
 <!-- VIDEOS:START -->
 <table>
+<tr><td><a href="https://www.youtube.com/watch?v=LIxOJWY2eiM"><img src="https://i.ytimg.com/vi/LIxOJWY2eiM/mqdefault.jpg" width="200" alt="Why GPU Nodes Break in Kubernetes | AI Platform Stack, Layer 1"></a></td><td><a href="https://www.youtube.com/watch?v=LIxOJWY2eiM">Why GPU Nodes Break in Kubernetes | AI Platform Stack, Layer 1</a></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE"><img src="https://i.ytimg.com/vi/F7yuT70EtsE/mqdefault.jpg" width="200" alt="Kubernetes Control Plane Explained in 2 Minutes"></a></td><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE">Kubernetes Control Plane Explained in 2 Minutes</a></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c"><img src="https://i.ytimg.com/vi/f-tgCJ6Av6c/mqdefault.jpg" width="200" alt="CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)"></a></td><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c">CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=gs3_7u7tH_M"><img src="https://i.ytimg.com/vi/gs3_7u7tH_M/mqdefault.jpg" width="200" alt="Build Your First Kubernetes Operator with Kubebuilder and Go"></a></td><td><a href="https://www.youtube.com/watch?v=gs3_7u7tH_M">Build Your First Kubernetes Operator with Kubebuilder and Go</a></td></tr>
 </table>
 <!-- VIDEOS:END -->
 
@@ -48,8 +48,8 @@
 
 <!-- SHORTS:START -->
 <table>
+<tr><td><a href="https://www.youtube.com/watch?v=XNlGcltuSjI"><img src="https://i.ytimg.com/vi/XNlGcltuSjI/mqdefault.jpg" width="120" alt="Why Your Kubernetes GPU Node Shows 0 GPUs"></a></td><td><a href="https://www.youtube.com/watch?v=XNlGcltuSjI">Why Your Kubernetes GPU Node Shows 0 GPUs</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=8Bev1UqIiHQ"><img src="https://i.ytimg.com/vi/8Bev1UqIiHQ/mqdefault.jpg" width="120" alt="Kubernetes control plane"></a></td><td><a href="https://www.youtube.com/watch?v=8Bev1UqIiHQ">Kubernetes control plane</a></td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=-t3I4D8Zm1I"><img src="https://i.ytimg.com/vi/-t3I4D8Zm1I/mqdefault.jpg" width="120" alt="I asked AI to build me a complete #k8s networking, learning plan, and it crushed it! ￼🔗IN COMMENTS"></a></td><td><a href="https://www.youtube.com/watch?v=-t3I4D8Zm1I">I asked AI to build me a complete #k8s networking, learning plan, and it crushed it! ￼🔗IN COMMENTS</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=1Wqx0vNot2Y"><img src="https://i.ytimg.com/vi/1Wqx0vNot2Y/mqdefault.jpg" width="120" alt="up to 65% off #kubernetes certification 🎉 If your #AcingTheCKA let me know in the comments #cka"></a></td><td><a href="https://www.youtube.com/watch?v=1Wqx0vNot2Y">up to 65% off #kubernetes certification 🎉 If your #AcingTheCKA let me know in the comments #cka</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=WkQTiBQO35g"><img src="https://i.ytimg.com/vi/WkQTiBQO35g/mqdefault.jpg" width="120" alt="Use Comet assistant to easily capture and reuse commands from any tech video! #perplexityai"></a></td><td><a href="https://www.youtube.com/watch?v=WkQTiBQO35g">Use Comet assistant to easily capture and reuse commands from any tech video! #perplexityai</a></td></tr>
 </table>
 <!-- SHORTS:END -->
