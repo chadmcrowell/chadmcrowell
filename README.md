@@ -38,9 +38,9 @@
 
 <!-- VIDEOS:START -->
 <table>
-<tr><td><a href="https://www.youtube.com/watch?v=LIxOJWY2eiM"><img src="https://i.ytimg.com/vi/LIxOJWY2eiM/mqdefault.jpg" width="200" alt="Why GPU Nodes Break in Kubernetes | AI Platform Stack, Layer 1"></a></td><td><a href="https://www.youtube.com/watch?v=LIxOJWY2eiM">Why GPU Nodes Break in Kubernetes | AI Platform Stack, Layer 1</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE"><img src="https://i.ytimg.com/vi/F7yuT70EtsE/mqdefault.jpg" width="200" alt="Kubernetes Control Plane Explained in 2 Minutes"></a></td><td><a href="https://www.youtube.com/watch?v=F7yuT70EtsE">Kubernetes Control Plane Explained in 2 Minutes</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c"><img src="https://i.ytimg.com/vi/f-tgCJ6Av6c/mqdefault.jpg" width="200" alt="CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)"></a></td><td><a href="https://www.youtube.com/watch?v=f-tgCJ6Av6c">CKA Under Pressure: A Better Way to Practice (KubeCon NA 2026 Talk)</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=TrFVE8RTN18"><img src="https://i.ytimg.com/vi/TrFVE8RTN18/mqdefault.jpg" width="200" alt="vLLM, KServe, and KEDA: LLM Serving on Kubernetes, Layer 4"></a></td><td><a href="https://www.youtube.com/watch?v=TrFVE8RTN18">vLLM, KServe, and KEDA: LLM Serving on Kubernetes, Layer 4</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=J5PMJVSWwAg"><img src="https://i.ytimg.com/vi/J5PMJVSWwAg/mqdefault.jpg" width="200" alt="Kueue, Gang Scheduling, and Admission: AI Platform Stack, Layer 3"></a></td><td><a href="https://www.youtube.com/watch?v=J5PMJVSWwAg">Kueue, Gang Scheduling, and Admission: AI Platform Stack, Layer 3</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=0QHIjAW5-q0"><img src="https://i.ytimg.com/vi/0QHIjAW5-q0/mqdefault.jpg" width="200" alt="Why Counting GPUs Fails in Kubernetes | AI Platform Stack, Layer 2"></a></td><td><a href="https://www.youtube.com/watch?v=0QHIjAW5-q0">Why Counting GPUs Fails in Kubernetes | AI Platform Stack, Layer 2</a></td></tr>
 </table>
 <!-- VIDEOS:END -->
 
@@ -48,8 +48,8 @@
 
 <!-- SHORTS:START -->
 <table>
-<tr><td><a href="https://www.youtube.com/watch?v=XNlGcltuSjI"><img src="https://i.ytimg.com/vi/XNlGcltuSjI/mqdefault.jpg" width="120" alt="Why Your Kubernetes GPU Node Shows 0 GPUs"></a></td><td><a href="https://www.youtube.com/watch?v=XNlGcltuSjI">Why Your Kubernetes GPU Node Shows 0 GPUs</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=8Bev1UqIiHQ"><img src="https://i.ytimg.com/vi/8Bev1UqIiHQ/mqdefault.jpg" width="120" alt="Kubernetes control plane"></a></td><td><a href="https://www.youtube.com/watch?v=8Bev1UqIiHQ">Kubernetes control plane</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=-t3I4D8Zm1I"><img src="https://i.ytimg.com/vi/-t3I4D8Zm1I/mqdefault.jpg" width="120" alt="I asked AI to build me a complete #k8s networking, learning plan, and it crushed it! ￼🔗IN COMMENTS"></a></td><td><a href="https://www.youtube.com/watch?v=-t3I4D8Zm1I">I asked AI to build me a complete #k8s networking, learning plan, and it crushed it! ￼🔗IN COMMENTS</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=4LCKvh2QjhY"><img src="https://i.ytimg.com/vi/4LCKvh2QjhY/mqdefault.jpg" width="120" alt="Your LLM's HPA Is Watching the Wrong Number #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=4LCKvh2QjhY">Your LLM's HPA Is Watching the Wrong Number #kubernetes</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=fxs3u4M7oM4"><img src="https://i.ytimg.com/vi/fxs3u4M7oM4/mqdefault.jpg" width="120" alt="Why 2 Kubernetes Jobs Can Deadlock 16 GPUs #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=fxs3u4M7oM4">Why 2 Kubernetes Jobs Can Deadlock 16 GPUs #kubernetes</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=XIdMQkwn1n8"><img src="https://i.ytimg.com/vi/XIdMQkwn1n8/mqdefault.jpg" width="120" alt="Kubernetes can't just count GPUs anymore. #Kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=XIdMQkwn1n8">Kubernetes can't just count GPUs anymore. #Kubernetes</a></td></tr>
 </table>
 <!-- SHORTS:END -->
