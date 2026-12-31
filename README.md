@@ -48,8 +48,8 @@
 
 <!-- SHORTS:START -->
 <table>
-<tr><td><a href="https://www.youtube.com/watch?v=n6d7sFPoplg"><img src="https://i.ytimg.com/vi/n6d7sFPoplg/mqdefault.jpg" width="120" alt="100% GPU Utilization Doesn't Mean 100% Useful #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=n6d7sFPoplg">100% GPU Utilization Doesn't Mean 100% Useful #kubernetes</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=oSCrAeKvXmQ"><img src="https://i.ytimg.com/vi/oSCrAeKvXmQ/mqdefault.jpg" width="120" alt="Round robin is wasting your GPUs. LLM routing on #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=oSCrAeKvXmQ">Round robin is wasting your GPUs. LLM routing on #kubernetes</a></td></tr>
-<tr><td><a href="https://www.youtube.com/watch?v=4LCKvh2QjhY"><img src="https://i.ytimg.com/vi/4LCKvh2QjhY/mqdefault.jpg" width="120" alt="Your LLM's HPA Is Watching the Wrong Number #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=4LCKvh2QjhY">Your LLM's HPA Is Watching the Wrong Number #kubernetes</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=yixmTKvf4es"><img src="https://i.ytimg.com/vi/yixmTKvf4es/mqdefault.jpg" width="120" alt="After all these years, Kuberoke is still going strong! 💪 #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=yixmTKvf4es">After all these years, Kuberoke is still going strong! 💪 #kubernetes</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=hvS7OT7NP-c"><img src="https://i.ytimg.com/vi/hvS7OT7NP-c/mqdefault.jpg" width="120" alt="How dependent resources get grouped together building CRDs in #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=hvS7OT7NP-c">How dependent resources get grouped together building CRDs in #kubernetes</a></td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=1Xo9OAjlqvI"><img src="https://i.ytimg.com/vi/1Xo9OAjlqvI/mqdefault.jpg" width="120" alt="CKA exam under pressure #kubernetes"></a></td><td><a href="https://www.youtube.com/watch?v=1Xo9OAjlqvI">CKA exam under pressure #kubernetes</a></td></tr>
 </table>
 <!-- SHORTS:END -->
